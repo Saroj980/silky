@@ -22,3 +22,4 @@ dev.db
 out/
 deploy-package/
 .env.deploy
+config.bat
